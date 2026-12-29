@@ -1,11 +1,10 @@
-title: Welcome to my blog!
-
-# My Blog
-
-## Idea 1
-  These are some of the things to be shared
-  1. Thing 1
-  2. Thing 2
-  3. Thing 3
-
 ---
+title: Welcome to my blog!
+---
+
+# Hello
+
+This is a blog with some idea
+1. kol
+2. nol
+3. gol
